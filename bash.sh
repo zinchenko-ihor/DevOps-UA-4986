@@ -1,4 +1,7 @@
 #!/bin/bash
+
+echo 'The practice started'
+
 COUNTER=0
 while [ $COUNTER -lt 10 ]
 do
